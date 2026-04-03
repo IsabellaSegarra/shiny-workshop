@@ -58,7 +58,8 @@ ui <- navbarPage(
                  # trout mainPanel ----
                  mainPanel(
                    
-                  plotOutput(outputId = "trout_scatterplot_output")
+                  plotOutput(outputId = "trout_scatterplot_output") %>% 
+                    withSpinner(color = "forestgreen", type = 5, size = 2)
                    
                  ) # END trout mainPanel
                  
@@ -86,7 +87,8 @@ ui <- navbarPage(
                       ),  # END penguin sidebarPanel
                       # penguin mainPanel ---
                       mainPanel(
-                        plotOutput(outputId = "penguins_histogram_output")
+                        plotOutput(outputId = "penguins_histogram_output")%>% 
+                          withSpinner(color = "royalblue", type = 5, size = 2)
                       ) # END penguin mainPanel 
                       
                     ) # END penguin sidebarLayout

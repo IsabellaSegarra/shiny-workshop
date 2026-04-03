@@ -5,6 +5,6 @@ account: isabella-segarra
 server: shinyapps.io
 hostUrl: https://api.shinyapps.io/v1
 appId: 17054909
-bundleId: 11802456
+bundleId: 11802569
 url: https://isabella-segarra.shinyapps.io/two-file-app/
 version: 1
